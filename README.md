@@ -18,7 +18,7 @@ Estudante de **Sistemas de Informação** na UNIP e **técnico em Análise e Des
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [CineRate](https://github.com/JaoMarcondes/Avaliacoes_filmes) | Sistema de avaliação de filmes com login, catálogo e CRUD completo | Java Swing · MySQL |
-| [Barbearia Thiago Coelho](https://github.com/JaoMarcondes/barbearia-thiago-coelho) | Site para barbearia com agendamento online | JavaScript · Supabase |
+| [Barbearia Thiago Coelho](https://github.com/JaoMarcondes/barbearia-thiago-coelho) | Site para barbearia com agendamento online, painel do barbeiro e campanhas por WhatsApp (Meta Cloud API) | JavaScript · Python/Flask · Supabase |
 | [Portfólio](https://github.com/JaoMarcondes/Portifolio-Guilherme) | Meu portfólio pessoal com os projetos que desenvolvi | HTML · CSS · JavaScript |
 | [Rozano e Pelegrini Advocacia](https://github.com/JaoMarcondes/advocacia-rozanoepelegrini) | Site institucional para escritório de advocacia | HTML · CSS |
 | [Studio Natally](https://github.com/JaoMarcondes/Studio-Natally) | Site institucional desenvolvido para cliente | HTML · CSS |
